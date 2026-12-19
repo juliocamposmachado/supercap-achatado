@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supercapacitor Achatado na Capa Colhedora — Placa EH-01 Rev. B · Julio Cesar Campos Machado</title>
+<meta name="description" content="Integração do supercapacitor prismático achatado (2,2 mm) à placa colhedora de energia da Capa Piezo: a capa caiu de 9,7 mm para 8,3 mm sem perder energia. Desenho, medidas e registro de autoria.">
+<meta property="og:title" content="Supercapacitor Achatado — Placa EH-01 Rev. B">
+<meta property="og:description" content="O componente mais alto da placa caiu de ~12 mm para 2,2 mm. Mesma energia, capa fina.">
+<meta property="og:image" content="https://juliocamposmachado.github.io/supercap-achatado/imagens/placa-revb.jpg">
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--txt:#e6edf3;--mut:#9fb0c3;--acc:#ffd54a;--grn:#7ee2a8}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55}
+  .wrap{max-width:980px;margin:0 auto;padding:24px 18px 60px;overflow:hidden}
+  header{text-align:center;padding:26px 0 8px} .kicker{color:var(--acc);letter-spacing:.14em;font-size:13px;font-weight:700;text-transform:uppercase}
+  h1{font-size:32px;margin:8px 0 6px} h1 b{color:var(--acc)} .sub{color:var(--mut);max-width:700px;margin:0 auto;font-size:17px}
+  h2{font-size:23px;margin:34px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px} h2 b{color:var(--acc)}
+  h3{font-size:18px;margin:22px 0 8px;color:var(--acc)}
+  img{max-width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);margin:14px auto}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left} th{background:#1c2430;color:var(--acc)}
+  .price{font-size:20px} .price b{color:var(--grn)}
+  .note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
+  a{color:var(--acc)} footer{text-align:center;color:var(--mut);font-size:14px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px}
+  code{font-size:12px;word-break:break-all}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Like Look Solutions · Registro de inovação</div>
+  <h1>Supercapacitor <b>Achatado</b> — Placa EH-01 Rev. B</h1>
+  <p class="sub">O tanque de energia da capa que colhe som deixou de ser um cilindro em pé: agora é uma placa de <b>2,2 mm</b> deitada na placa. Mesma energia guardada, capa fina de verdade.</p>
+</header>
+
+<h2>O problema: o <b>cilindro mandava na espessura</b></h2>
+<p>Na Rev. A da placa da <a href="https://juliocamposmachado.github.io/capa-piezo-redmi-note14/">Capa Piezo Geradora</a>, o supercapacitor C1 era um cilindro de ~12 mm de altura no meio da placa. Ele era, sozinho, o componente mais alto do conjunto — e obrigava a capa a ter ≈ 9,7 mm de espessura. Numa capa de celular, cada milímetro conta: capa grossa incomoda no bolso e na mão.</p>
+
+<h2>A solução: <b>prismático achatado</b> integrado ao desenho</h2>
+<img src="imagens/desenho-comparacao.png" alt="Comparação entre supercapacitor cilíndrico e achatado">
+<img src="imagens/placa-revb.jpg" alt="Placa EH-01 Rev. B montada, com o supercapacitor achatado numerado">
+<table>
+  <tr><th></th><th>Rev. A — cilíndrico</th><th>Rev. B — achatado</th></tr>
+  <tr><td>Componente C1</td><td>1 F / 3,3 V, cilindro Ø ~8 × 12 mm</td><td><b>1,5 F / 2,7 V, prismático 21 × 14 × 2,2 mm</b></td></tr>
+  <tr><td>Energia guardada</td><td>≈ 5,4 J</td><td>≈ 5,5 J</td></tr>
+  <tr><td>Componente mais alto da placa</td><td>~12 mm</td><td><b>2,2 mm</b></td></tr>
+  <tr><td>Espessura final da capa</td><td>≈ 9,7 mm</td><td><b>≈ 8,3 mm</b></td></tr>
+  <tr><td>Função no circuito</td><td colspan="2">Tanque de energia: acumula a colheita gota a gota e alimenta o conversor que entrega 5 V ao USB-C</td></tr>
+</table>
+
+<h2>Estado da arte — <b>honestidade de registro</b></h2>
+<div class="note">
+<p>O formato prismático achatado de supercapacitor <b>existe comercialmente</b>: a CAP-XX lançou o DMV750 (3 V, 750 mF, 21 × 14 × 2,2 mm) em fevereiro de 2023, e há equivalentes de outros fabricantes. <b>Não reivindicamos a invenção do componente.</b></p>
+<p>O que este registro documenta é a <b>integração original</b>: o uso do supercapacitor achatado como tanque de energia numa placa colhedora piezoelétrica de capa de celular (placa EH-01, 60 × 40 mm), com o arranjo de componentes, trilhas e serigrafia publicados — desenho que reduz a espessura da capa sem perder energia armazenada. É esse conjunto (placa + capa) que segue para o depósito de modelo de utilidade no INPI.</p>
+</div>
+
+<h2>Registro e <b>anterioridade</b></h2>
+<ul>
+  <li>Concebida e publicada em <b>19/12/2026</b> por Julio Cesar Campos Machado.</li>
+  <li>Foto da placa Rev. B — SHA-256: <code>0d442a0a8369b078a09edfbdbe82b4c7c6d68aca248fed8f078336661e291311</code></li>
+  <li>Desenho comparativo — SHA-256: <code>63dddd45ce12243cef14bc118579bf925d01d8b625be5d629d756598da142af4</code></li>
+  <li>Documento da placa: <a href="https://github.com/juliocamposmachado/capa-piezo-redmi-note14/blob/main/PLACA.md">PLACA.md</a> (Rev. A e Rev. B).</li>
+  <li>Prazo de graça para depósito no INPI (art. 12): até <b>18/12/2027</b>.</li>
+</ul>
+
+<h2>Projetos <b>irmãos</b></h2>
+<ul>
+  <li><a href="https://juliocamposmachado.github.io/capa-piezo-redmi-note14/">Capa Piezo Geradora</a> — a capa que colhe som e vibração</li>
+  <li><a href="https://juliocamposmachado.github.io/bocal-sem-fio/">Bocal Sem Fio</a> — iluminação por ressonância magnética</li>
+</ul>
+
+<footer>
+  Site criado por Julio Cesar Campos Machado · Like Look Solutions (desde 1994)<br>
+  Contato: juliocamposmachado@gmail.com · <a href="https://www.linkedin.com/in/juliocamposmachado">LinkedIn</a> · WhatsApp da Rádio Tatuapé FM: +55 11 97060-3441
+</footer>
+</div>
+</body>
+</html>
